@@ -1,0 +1,14 @@
+[project]
+name = "pkvault"
+version = "0.1.0"
+description = "A local CLI vault that stores API keys encrypted and injects them into commands at runtime"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+pkvault = "pkvault:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
